@@ -1,5 +1,6 @@
- |SI.NO|Student Name|Student USN|
- |1|Madhura.M|01fe21bec229|
- |2|Rakshita Waali|01fe21bec238|
- |3|Madhushree Hegde|01fe21bec040|
+ |SI.NO|Student Name|Roll No|Student USN|
+ |1|Rakshita Patgar|1642|01fe21bec233|
+ |2|Vaishnavi C.G|1602|01fe21bcs271|
+ |3|Vinit Pai|1604|01fe21bcs273|
+ |4|Shreesh Hegde|1635|01fe21bec040|
  
